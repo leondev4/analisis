@@ -16,3 +16,7 @@
 
 # Para salir del entorno:
 deactivate
+
+# iniciar el API
+`uvicorn main:app --reload 
+--port 8000`
